@@ -35,21 +35,25 @@
   },
   "overrides": {
     "devalue": "^5.8.1",
-    "esbuild": "^0.28.1"
+    "esbuild": "^0.28.1",
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    }
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@eslint/js": "^10.0.1",
     "@types/js-yaml": "^4.0.9",
-    "@typescript-eslint/eslint-plugin": "^8.76.0",
-    "@typescript-eslint/parser": "^8.76.0",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
+    "@typescript-eslint/parser": "^8.77.0",
     "@vitest/coverage-v8": "^5.1.2",
     "@vitest/ui": "^5.1.2",
     "eslint": "^10.17.0",
     "eslint-plugin-astro": "^3.2.3",
     "happy-dom": "^21.0.4",
-    "js-yaml": "^5.6.0",
-    "lighthouse": "^13.9.0",
+    "js-yaml": "^5.6.1",
+    "lighthouse": "^13.9.1",
     "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2",
     "typescript": "^6.0.3",
